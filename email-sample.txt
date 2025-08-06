@@ -1,0 +1,119 @@
+Return-Path: <cert@etsdc.com>
+Authentication-Results: [recipient's mail server];
+	dkim=none;
+	dmarc=fail reason="No valid SPF, No valid DKIM" header.from=etsdc.com (policy=quarantine);
+	spf=softfail ([recipient's mail server]: 185.222.57.74 is neither permitted nor denied by domain of cert@etsdc.com) smtp.mailfrom=cert@etsdc.com
+Received: from etsdc.com (unknown [185.222.57.74])
+	by [recipient's mail server] (Postfix) with ESMTP id [information removed]
+	for <[recipient's email address]>; Mon, 12 May 2025 08:45:35 +0000 (UTC)
+From: Sedra Al Jundi <cert@etsdc.com>
+To: [recipient's email address]
+Subject: RE: Urgent: Confirmation Required for Invoice & Down Payment Details
+Date: 12 May 2025 01:45:33 -0700
+Message-ID: <20250512014532.63FE56B89701F86C@etsdc.com>
+MIME-Version: 1.0
+Content-Type: multipart/mixed;
+	boundary="----=_NextPart_000_0012_2C42F517.7C3F48E9"
+X-Recommended-Action: reject
+
+This is a multi-part message in MIME format.
+
+------=_NextPart_000_0012_2C42F517.7C3F48E9
+Content-Type: multipart/related;
+	boundary="----=_NextPart_001_0013_2C42F517.7C3F48E9"
+
+
+------=_NextPart_001_0013_2C42F517.7C3F48E9
+Content-Type: text/html
+Content-Transfer-Encoding: quoted-printable
+
+<!DOCTYPE HTML>
+
+<html><head><title></title>
+<meta http-equiv=3D"X-UA-Compatible" content=3D"IE=3Dedge">
+</head>
+<body style=3D"margin: 0.4em;">
+<p data-end=3D"227" data-start=3D"218">Dear Sir,</p><p>
+</p><p data-end=3D"264" data-start=3D"229">I hope this message finds you we=
+ll.</p><p>
+</p><p data-end=3D"411" data-start=3D"266">Please confirm receipt of the at=
+tached proforma invoice and the 30% down payment (in EUR), which was remitt=
+ed to your account on&nbsp;April 28, 2025.</p><p>
+</p><p data-end=3D"594" data-start=3D"413">As we are preparing to remit the=
+ remaining 70% by the end of this week, kindly confirm whether the same acc=
+ount details listed in the invoice should be used for the balance payment.<=
+/p><p>
+</p><p data-end=3D"701" data-start=3D"596">The invoice is attached for your=
+ reference. We would appreciate your prompt confirmation by return email.</=
+p><p>
+</p><p data-end=3D"748" data-start=3D"703">Thank you in advance for your sw=
+ift response.<br><br></p>
+<p class=3D"MsoNormal" style=3D"margin: 0px; color: rgb(34, 34, 34); text-t=
+ransform: none; text-indent: 0px; letter-spacing: normal; font-family: Aria=
+l, Helvetica, sans-serif; font-size: small; font-style: normal; font-weight=
+: 400; word-spacing: 0px; white-space: normal; orphans: 2; widows: 2; backg=
+round-color: rgb(255, 255, 255); font-variant-ligatures: normal; font-varia=
+nt-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness:=
+ initial; text-decoration-style: initial;=20
+text-decoration-color: initial;"><span style=3D"color: black; font-family: =
+Arial, sans-serif;"><u></u>&nbsp;<u></u></span></p>
+<p class=3D"MsoNormal" style=3D"margin: 0px; color: rgb(34, 34, 34); text-t=
+ransform: none; text-indent: 0px; letter-spacing: normal; font-family: Aria=
+l, Helvetica, sans-serif; font-size: small; font-style: normal; font-weight=
+: 400; word-spacing: 0px; white-space: normal; orphans: 2; widows: 2; backg=
+round-color: rgb(255, 255, 255); font-variant-ligatures: normal; font-varia=
+nt-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness:=
+ initial; text-decoration-style: initial;=20
+text-decoration-color: initial;"><b><span style=3D'color: rgb(0, 32, 96); f=
+ont-family: "Times New Roman", serif; font-size: 16pt;'>Sedra Al Jundi<u></=
+u><u></u></span></b></p>
+<p class=3D"MsoNormal" style=3D"margin: 0px; color: rgb(34, 34, 34); text-t=
+ransform: none; text-indent: 0px; letter-spacing: normal; font-family: Aria=
+l, Helvetica, sans-serif; font-size: small; font-style: normal; font-weight=
+: 400; word-spacing: 0px; white-space: normal; orphans: 2; widows: 2; backg=
+round-color: rgb(255, 255, 255); font-variant-ligatures: normal; font-varia=
+nt-caps: normal; -webkit-text-stroke-width: 0px; text-decoration-thickness:=
+ initial; text-decoration-style: initial;=20
+text-decoration-color: initial;"><span style=3D"color: navy; font-size: 10p=
+t;">Best Regards /<span>&nbsp;</span></span><span lang=3D"AR-SA" style=3D"c=
+olor: navy; font-family: Arial, sans-serif; font-size: 10pt;" dir=3D"RTL">&=
+#1605;&#1593; &#1571;&#1591;&#1610;&#1576; &#1575;&#1604;&#1578;&#1581;&#16=
+10;&#1575;&#1578;</span><span style=3D"color: black; font-size: 12pt;"><br>=
+</span><b><span style=3D"color: navy; font-size: 12pt;">
+<img align=3D"baseline" alt=3D"" src=3D"cid:etsdc.jpg" border=3D"0" hspace=
+=3D"0" width=3D"113" height=3D"55"><br></span></b><span style=3D"color: nav=
+y; font-size: 10pt;">ETSDC Account Department<br>P.O.Box : 35450 Abu Dhabi,=
+</span><span style=3D"color: navy; font-size: 12pt;"><span>&nbsp;</span></s=
+pan><span style=3D"color: navy; font-size: 10pt;">(<b>U.A.E</b>)</span><spa=
+n style=3D"color: navy; font-size: 12pt;"><br></span><b><span style=3D"colo=
+r: navy; font-size: 10pt;">Tel</span></b>
+<span style=3D"color: navy; font-size: 10pt;">&nbsp; : +971-2-5552034 EX 31=
+8 |&nbsp;&nbsp;<span>&nbsp;</span><b>Fax</b>&nbsp; : +971-2-5547717<br><b>E=
+mail</b><span>&nbsp;</span>:<span>&nbsp;</span></span><u><span style=3D"col=
+or: blue; font-size: 10pt;"><a style=3D"color: rgb(17, 85, 204);" target=3D=
+"_blank"><span style=3D"color: blue;">acct1@etsdc.com</span></a></span></u>=
+<span style=3D"color: navy; font-size: 10pt;"><span>&nbsp;</span>|<span>&nb=
+sp;</span><b>Visit<span>&nbsp;</span><span class=3D"il">
+us</span></b><span>&nbsp;</span><b>@</b><span>&nbsp;</span>
+<a style=3D"color: rgb(17, 85, 204);" href=3D"http://secure-web.cisco.com/1=
+fDCF4DaqSjUAy2RVmJkVsFvLqCLq5qQT_rA7tWydM6oZ5nyRr6hCwOlbEejhT8wfwdxQaDfRgsc=
+JephaFEy6p13qDIQ1f05E3ZplX8c_UNHrBkJL_jNnvueKiB9UBlU7X7fNAfV9Ub3tpROQ7WP67g=
+fxfapdMF7_3ddk9FlMtAGFutLEKEQrqVTZMVXjp1zoJgXRE8AlV-MgKr8uLX91fGjHpN_9YzAVR=
+ZhM4rxOb0waGVWdYUR7t8HdnHKiFS4gLaXC3fOfuw5EcC7eF0j2bPMNgI0ld2fM0uuyoPQMvLZM=
+daBWXbDBX7g0AQ_LkvxJq76jXAUKZ-IO4hcB_rF82WVeeNsHdrYqQAZbvQRWq9k/http%3A%2F%=
+2Fwww.etsdc.com%2F" target=3D"_blank"=20
+data-saferedirecturl=3D"https://www.google.com/url?q=3Dhttp://secure-web.ci=
+sco.com/1fDCF4DaqSjUAy2RVmJkVsFvLqCLq5qQT_rA7tWydM6oZ5nyRr6hCwOlbEejhT8wfwd=
+xQaDfRgscJephaFEy6p13qDIQ1f05E3ZplX8c_UNHrBkJL_jNnvueKiB9UBlU7X7fNAfV9Ub3tp=
+ROQ7WP67gfxfapdMF7_3ddk9FlMtAGFutLEKEQrqVTZMVXjp1zoJgXRE8AlV-MgKr8uLX91fGjH=
+pN_9YzAVRZhM4rxOb0waGVWdYUR7t8HdnHKiFS4gLaXC3fOfuw5EcC7eF0j2bPMNgI0ld2fM0uu=
+yoPQMvLZMdaBWXbDBX7g0AQ_LkvxJq76jXAUKZ-IO4hcB_rF82WVeeNsHdrYqQAZbvQRWq9k/ht=
+tp%253A%252F%252Fwww.etsdc.com%252F&amp;source=3Dgmail&a
+mp;a&#10;mp;a&#10;mp;ust=3D1746527405358000&amp;usg=3DAOvVaw3axrgohpldSon75=
+mJ39dZu"><span style=3D"color: blue;">www.etsdc.com</span></a></span><span =
+style=3D"color: black; font-size: 12pt;"><br></span><span style=3D"color: d=
+arkgreen; font-family: Webdings; font-size: 16pt;">P</span><span style=3D"c=
+olor: rgb(26, 66, 34); font-size: 9pt;"><span>&nbsp;</span></span><span lan=
+g=3D"EN" style=3D"color: rgb(26, 66, 34); font-size: 9pt;">Please consider =
+the environment before printing this email</span></p><p>
+</p>
